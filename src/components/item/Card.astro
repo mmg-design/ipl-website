@@ -407,6 +407,9 @@ const reveal = variant === "pathway" || variant === "nav-training";
       &.crop-softball .card_photo > img {
         object-position: 50% 30%;
       }
+      &.crop-den .card_photo > img {
+        object-position: 50% 12%;
+      }
     }
     /* Training cards: on hover, the icon and title slide up and the line of
        copy opens underneath. Touch screens, which cannot hover, always show
@@ -501,7 +504,6 @@ const reveal = variant === "pathway" || variant === "nav-training";
     }
     /* Any branded card: keep the top of the photo (heads) in frame. */
     .card_wrap.crop-top .card_photo > img { object-position: 50% 0%; }
-    .card_wrap.crop-den .card_photo > img { object-position: 50% 22%; }
     .card_wrap.nav-feature {
       .card_title,
       .card_description {

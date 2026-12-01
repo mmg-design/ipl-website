@@ -64,7 +64,8 @@ export const features = [
   {
     heading: "The Den by 2SP",
     text: "Sports performance training that builds stronger, faster and more explosive athletes.",
-    image: asset("28ee9.webp"),
+    image: "/images/the-den/den-box-jump-force-plate.webp",
+    crop: "den",
     href: "/the-den",
   },
 ];
