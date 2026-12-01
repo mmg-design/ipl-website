@@ -1,7 +1,6 @@
 /** Team Rentals page content (/training/team-rentals). Field and cage blocks, Pro Practice, org days. */
 import { contact, training } from "@/data/home";
 
-// 2 hour combo price ($500) matches Swift but looks high next to $200 / $230; confirm with Shani.
 const request = `${contact}?subject=Team%20block%20request`;
 const navCard = training.find((t) => t.id === "team-training")!;
 
@@ -16,12 +15,12 @@ export const hero = {
 
 export const pricing = {
   eyebrow: "Rates",
-  heading: "Field and cage combos.",
-  text: "Full infield plus cages, reserved by the block. Contact us to schedule. Teams that commit to 12 weeks or more receive a discount.",
+  heading: "Field + 1 cage rental.",
+  text: "Every booking includes use of the field plus one batting cage at the same time for the full rental period. Contact us to schedule. Teams that commit to 12 weeks or more receive a discount.",
   tiers: [
-    { name: "1 hour combo", price: "$200", note: "per block", features: ["Full turf infield", "Cages included", "HitTrax in every cage"], image: "/images/figma/dc8a9.webp", alt: "The full turf infield at IPL", cta: { label: "Request this block", href: request } },
-    { name: "1.5 hour combo", price: "$230", note: "per block", features: ["Full turf infield", "Cages included", "HitTrax in every cage", "Time for a full practice plan"], image: "/images/figma/cc2e2.webp", alt: "A team practicing on the indoor infield", featured: true, badge: "Most booked", cta: { label: "Request this block", href: request } },
-    { name: "2 hour combo", price: "$500", note: "per block", features: ["Full turf infield", "Cages included", "HitTrax in every cage", "Room for a full roster", "Discount for 12+ week commitments"], image: "/images/figma/card-infield.webp", alt: "The IPL infield from home plate", cta: { label: "Request this block", href: request } },
+    { name: "1 hour", price: "$200", note: "field + 1 cage", features: ["Full turf infield", "One batting cage, same time", "HitTrax in the cage"], image: "/images/figma/dc8a9.webp", alt: "The full turf infield at IPL", cta: { label: "Request this block", href: request } },
+    { name: "1.5 hours", price: "$300", note: "field + 1 cage", features: ["Full turf infield", "One batting cage, same time", "HitTrax in the cage", "Time for a full practice plan"], image: "/images/figma/cc2e2.webp", alt: "A team practicing on the indoor infield", featured: true, badge: "Most booked", cta: { label: "Request this block", href: request } },
+    { name: "2 hours", price: "$400", note: "field + 1 cage", features: ["Full turf infield", "One batting cage, same time", "HitTrax in the cage", "Room for a full roster", "Discount for 12+ week commitments"], image: "/images/figma/card-infield.webp", alt: "The IPL infield from home plate", cta: { label: "Request this block", href: request } },
   ],
 };
 
