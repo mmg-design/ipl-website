@@ -146,7 +146,7 @@ export const programs = [
   {
     id: "winter-leagues",
     heading: "6v6 Winter Baseball and Softball Leagues",
-    text: "10U, 12U and 14U fastpitch, plus 6v6 baseball for players up to age 12, on the indoor turf infield. It is all about live reps in a fast-paced, competitive environment during the off-season. Email us to join for Winter 2027.",
+    text: "Softball and baseball 6v6 games held on the indoor turf infield, with divisions for multiple age groups. It is all about live reps in a fast-paced, competitive environment during the off-season. Email us to join for Winter 2027.",
     image: asset("cc2e2.webp"),
     href: "/programs#leagues",
   },

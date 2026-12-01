@@ -18,6 +18,7 @@ export const hero = {
 export const skills = {
   eyebrow: "What gets worked on",
   heading: "Build skills that help on and off the diamond.",
+  text: "Below are some examples of the tools athletes will learn working with a CMG mental performance coach.",
   items: [
     {
       title: "Pre-pitch routine",
@@ -57,7 +58,7 @@ export const audience = {
   heading: "Athletes, parents, teams.",
   text: "The athlete who dominates practice and disappears in games. The player who gets rattled after a mistake or bad call. The team that plays tight in tournaments.",
   points: [
-    { title: "One on one", text: "Private sessions with a Champion Mindset coach, in person or virtually." },
+    { title: "One on one", text: "Private sessions with a Champion Mindset coach, in person at their Birmingham office or virtually." },
     { title: "Teams and groups", text: "Custom workshops for teams, coaches or parents." },
   ],
   button: { label: "Book a session", href: cmg },
@@ -79,7 +80,7 @@ export const faqs = {
   items: [
     { question: "What is mental performance coaching?", answer: "Training the skills that decide how an athlete plays under pressure: confidence, focus, routines and how they respond to mistakes. It gets coached and practiced like a swing or a delivery, not talked about once and forgotten." },
     { question: "Is this therapy?", answer: "No. This is performance coaching for sport: routines, focus, confidence and handling pressure. If you're looking for clinical mental health care, start with your athlete's doctor." },
-    { question: "Where do sessions happen?", answer: "Private sessions are in person or virtual from home. Team workshops, camps and special events can run at IPL." },
+    { question: "Where do sessions happen?", answer: "Private sessions are in person at Champion Mindset Group's office in Birmingham, Michigan, or virtual from home. Team workshops, camps and special events can run at IPL." },
     { question: "How much does it cost?", answer: "Champion Mindset Group sets its own rates and handles booking. IPL athletes get 10% off their first private session. Mention IPL when you book." },
     { question: "How do I book?", answer: "Book directly with Champion Mindset Group at champmindset.com. Have a question first? Contact IPL and we'll point you to the right coach." },
     { question: "Can my whole team do this?", answer: "Yes. Champion Mindset Group runs team development on communication, leadership and shared routines, and joins IPL camps and special events. Contact us to set one up." },
