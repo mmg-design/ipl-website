@@ -15,7 +15,7 @@ export const training = [
     id: "softball",
     href: "/training/softball",
     heading: "Softball Training",
-    text: "Lessons and teamwork on the full indoor infield",
+    text: "Private and small-group hitting and fielding",
     image: asset("1cf5b.webp"),
     icon: asset("6e2ad.svg"),
     crop: "softball",
@@ -145,7 +145,7 @@ export const facility = [
 export const programs = [
   {
     id: "winter-leagues",
-    heading: "6v6 Winter Softball Leagues",
+    heading: "6v6 Winter Baseball and Softball Leagues",
     text: "10U, 12U and 14U fastpitch, plus 6v6 baseball for players up to age 12, on the indoor turf infield. It is all about live reps in a fast-paced, competitive environment during the off-season. Email us to join for Winter 2027.",
     image: asset("cc2e2.webp"),
     href: "/programs#leagues",

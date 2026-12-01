@@ -56,7 +56,7 @@ export const faqs = {
   items: [
     { question: "What age can start?", answer: "Most athletes start structured pitching work once they can hold a routine, usually late elementary or early middle school. Younger than that, we focus on throwing mechanics and athleticism." },
     { question: "Do you coach fastpitch?", answer: "Not right now. High Performance pitching lessons are for baseball pitchers and do not currently include fastpitch. Softball athletes can see our softball training page for lessons and programs." },
-    { question: "How often should my pitcher come?", answer: "Once a week during the off season is the standard. More than that without the strength work is not better." },
+    { question: "How often should my pitcher come?", answer: "It depends on the path. HP throwing programs meet several times a week so the work builds on itself. Private lessons are usually once a week, with a throwing plan to follow in between. Your coach will recommend a schedule after the first session." },
     { question: "Do you do arm care only?", answer: "Yes. Arm care programming through The Den is available without lessons." },
     { question: "Can a parent sit in?", answer: "Yes. We would rather you hear it from the coach than from your kid in the car." },
   ],
