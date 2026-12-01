@@ -29,7 +29,7 @@ export const model = {
     { title: "One building", text: "No driving between a pitching coach and a gym." },
   ],
   button: { label: "Book a lesson", href: swift.lessons.hp60 },
-  image: "/images/figma/28ee9.webp",
+  image: "/images/the-den/den-box-jump-force-plate.webp",
   alt: "Athletes training in The Den",
 };
 

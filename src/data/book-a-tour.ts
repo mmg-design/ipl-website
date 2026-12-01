@@ -18,7 +18,7 @@ export const hero = {
 
 /** Facility only: cages, turf, The Den, HitTrax. Two rows drift in opposite directions. */
 export const collage = [
-  { src: "/images/figma/28ee9.webp" },
+  { src: "/images/the-den/den-box-jump-force-plate.webp" },
   { src: "/images/figma/9ae85.webp" },
   { src: "/images/figma/78fac.webp" },
   { src: "/images/figma/47586.webp" },
@@ -49,7 +49,7 @@ export const stops = {
   items: [
     { title: "The Cages", text: "Six tunnels, HitTrax live on the screens.", image: "/images/figma/47586.webp", alt: "Hitter in a batting cage with the HitTrax screen behind", position: "50% 35%" },
     { title: "The Infield", text: "Turf built to softball dimensions. Walk the bases.", image: "/images/infield-turf.webp", alt: "Indoor turf infield at Inge Performance Lab" },
-    { title: "The Den", text: "The 2SP strength room.", image: "/images/figma/582d5.webp", alt: "Athletes training box jumps in The Den strength room" },
+    { title: "The Den", text: "The 2SP strength room.", image: "/images/the-den/den-box-jump-force-plate.webp", alt: "An athlete jumping onto the 2SP force plate while a coach watches in The Den" },
   ],
 };
 

@@ -71,8 +71,8 @@ export const pricing = {
   heading: "Lesson pricing.",
   text: "One-on-one. Book 30 or 60 minutes online. A deposit is paid at booking and the remainder is due at the lesson.",
   tiers: [
-    { name: "Jordan Humitz", price: "$85", note: "per hour, $60 per 30 minutes", features: ["Softball hitting", "HitTrax in softball mode", "30 or 60 minute lessons"], image: "/images/batting-cages/hero.webp", alt: "A hitter in an IPL cage", cta: { label: "Book a lesson", href: l.jordan60 } },
-    { name: "Megan Bondy", price: "$110", note: "per hour, $65 per 30 minutes", features: ["Softball hitting", "HitTrax on every swing", "30 or 60 minute lessons"], image: "/images/batting-cages/hittrax.webp", alt: "A coach reviewing HitTrax data", cta: { label: "Book a lesson", href: l.megan60 } },
+    { name: "Jordan Humitz", price: "$85", note: "per hour, $60 per 30 minutes", features: ["Softball hitting", "HitTrax in softball mode", "30 or 60 minute lessons"], image: "/images/coaches/jordan-humitz.webp", alt: "Jordan Humitz, softball hitting coach at IPL", imagePosition: "50% 0%", cta: { label: "Book a lesson", href: l.jordan60 } },
+    { name: "Megan Bondy", price: "$110", note: "per hour, $65 per 30 minutes", features: ["Softball hitting", "HitTrax on every swing", "30 or 60 minute lessons"], image: "/images/coaches/megan-bondy.webp", alt: "Megan Bondy, softball hitting coach at IPL", imagePosition: "50% 0%", cta: { label: "Book a lesson", href: l.megan60 } },
     { name: "Taylor Wagner", price: "$130", note: "per hour, $65 per 30 minutes", features: ["Softball catching", "Receiving, blocking and throwing", "30 or 60 minute lessons"], image: "/images/figma/cc2e2.webp", alt: "Players on the indoor field", cta: { label: "Book a lesson", href: l.taylor60 } },
   ],
 };

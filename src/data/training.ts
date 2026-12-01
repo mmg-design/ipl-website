@@ -16,7 +16,7 @@ export const collage = [
   { src: "/images/the-den/room.webp" },
   { src: "/images/hittrax/derby.webp" },
   { src: "/images/figma/11101.webp" },
-  { src: "/images/figma/28ee9.webp" },
+  { src: "/images/the-den/den-box-jump-force-plate.webp" },
 ];
 
 export const pathways: Pathway[] = [
