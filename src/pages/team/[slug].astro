@@ -54,16 +54,16 @@ const others = team.filter((m) => m.area === member.area && m.slug !== member.sl
   @layer components {
     .team-profile { display: flex; flex-direction: column; gap: 2.5rem; width: 100%; }
     .team-profile_back { align-self: flex-start; font-weight: var(--primary-bold); color: inherit; text-decoration: none; opacity: 0.75; }
-    .team-profile_back:hover { opacity: 1; text-decoration: underline; }
+    .team-profile_back:hover { opacity: 1; }
     .team-profile_grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: start; }
     .team-profile_photo { aspect-ratio: 4 / 5; border-radius: 1rem; overflow: hidden; background: #d9d9d9; }
     .team-profile_photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .team-profile_content { display: flex; flex-direction: column; gap: 1.25rem; }
+    .team-profile_content { display: flex; flex-direction: column; gap: 1.5rem; }
     .team-profile_area { margin: 0; font-size: 0.875rem; font-weight: var(--primary-bold); text-transform: uppercase; letter-spacing: 0.08em; color: #c8321a; }
     .team-profile_name { margin: 0; font-size: clamp(2.25rem, 4.5vw, 3.5rem); line-height: 1.05; }
     .team-profile_role { position: static; align-self: flex-start; font-size: 0.9375rem; }
-    .team-profile_text { margin: 0; font-size: 1.125rem; line-height: 1.7; max-width: 38rem; }
-    .team-profile_more { display: flex; flex-direction: column; gap: 1.5rem; padding-top: 2rem; border-top: 1px solid rgb(0 0 0 / 0.12); }
+    .team-profile_text { margin: 0; font-size: 1.125rem; line-height: 1.8; max-width: 38rem; }
+    .team-profile_more { display: flex; flex-direction: column; gap: 2rem; padding-top: 2rem; }
     @media (width < 48rem) { .team-profile_grid { grid-template-columns: 1fr; gap: 2rem; } }
   }
 </style>

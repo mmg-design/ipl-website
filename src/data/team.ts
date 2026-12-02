@@ -12,6 +12,8 @@ export interface TeamMember {
   role: string;
   area: TeamArea;
   photo?: string;
+  /** Crop focus for the photo. */
+  position?: string;
   /** Short line for the card. */
   bio: string;
   /** Profile page paragraphs. Falls back to `bio`. */
@@ -45,7 +47,7 @@ export const team: TeamMember[] = [
     bio: "Scheduling, memberships and the first face you see at IPL." },
   { slug: "rob-heumann", name: "Rob Heumann", role: "Lead Hitting Instructor", area: "baseball",
     bio: "Assistant varsity baseball and hitting coach at Detroit Country Day School.", link: baseball },
-  { slug: "doug-miller", name: "Doug Miller", role: "Hitting Instructor", area: "baseball",
+  { slug: "doug-miller", name: "Doug Miller", role: "Hitting Instructor", area: "baseball", photo: p("doug-miller.webp"),
     bio: "Former collegiate centerfielder focused on sound, confident hitters.",
     about: ["Doug Miller is a former collegiate baseball player who earned All-Region honors as a freshman centerfielder. He has spent his life on the ball field and has a passion for hitting and player development.", "His approach builds fundamentally sound, efficient swings, tailored to each athlete. Beyond mechanics, he puts a strong emphasis on the mental side: staying composed, trusting your preparation and approaching every at-bat with purpose."], link: baseball },
   { slug: "owen-hopkins", name: "Owen Hopkins", role: "Catching and Hitting Instructor", area: "baseball",
@@ -58,7 +60,7 @@ export const team: TeamMember[] = [
     bio: "Receiving, blocking, framing and throwing out runners.", link: softball },
   { slug: "kyle-fedorka", name: "Kyle Fedorka", role: "High Performance Training", area: "pitching",
     bio: "Pitching mechanics, velocity and arm care.", link: pitching },
-  { slug: "jarret-olson", name: "Jarret Olson", role: "High Performance Training", area: "pitching",
+  { slug: "jarret-olson", name: "Jarret Olson", role: "High Performance Training", area: "pitching", photo: p("jarret-olson.webp"), position: "20% 50%",
     bio: "Throwing programs and pitching development.", link: pitching },
   { slug: "aaron-abraham", name: "Aaron Abraham", role: "Director, 2SP", area: "strength",
     bio: "Leads strength, speed and conditioning in The Den.", link: den },
