@@ -1,6 +1,7 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 import { slotContent } from "@/utils/slots.ts";
+import { web3formsKey, formEndpoint } from "@/data/forms";
 
 interface Props extends HTMLAttributes<"form"> {
   /** Set to `false` to omit the component. */
@@ -18,7 +19,7 @@ interface Props extends HTMLAttributes<"form"> {
 const {
   render = true,
   name,
-  action,
+  action: actionProp,
   successMessage = "Thanks — we will be in touch.",
   errorMessage = "That did not send. Please try again.",
   method = "post",
@@ -27,6 +28,9 @@ const {
 } = Astro.props;
 
 const content = await slotContent(Astro.slots);
+// Every form posts to Web3Forms once the key is set, unless a page passes its own endpoint.
+const action = actionProp ?? (web3formsKey ? formEndpoint : undefined);
+const useWeb3 = action === formEndpoint && web3formsKey;
 ---
 
 {
@@ -43,6 +47,14 @@ const content = await slotContent(Astro.slots);
         method={method}
         {...rest}
       >
+        {useWeb3 && (
+          <>
+            <input type="hidden" name="access_key" value={web3formsKey} />
+            <input type="hidden" name="subject" value={`IPL website: ${name} form`} />
+            <input type="hidden" name="from_name" value="Inge Performance Lab website" />
+            <input type="checkbox" name="botcheck" class="form_botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          </>
+        )}
         <Fragment set:html={content} />
       </form>
 
@@ -75,7 +87,8 @@ const content = await slotContent(Astro.slots);
       if (submit) submit.disabled = true;
 
       try {
-        if (endpoint) {
+        if (!endpoint) throw new Error("No form endpoint set");
+        {
           const answer = await fetch(endpoint, {
             method: fields.method || "post",
             body: new FormData(fields),
@@ -109,6 +122,8 @@ const content = await slotContent(Astro.slots);
       row-gap: var(--space-8);
       column-gap: var(--space-8);
     }
+
+    .form_botcheck { display: none !important; }
 
     .form_note {
       display: none;
