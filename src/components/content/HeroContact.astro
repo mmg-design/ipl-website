@@ -61,7 +61,10 @@ const paths: Record<string, string> = {
     .hero-contact_content { display: flex; flex-direction: column; align-items: flex-start; gap: 1.75rem; }
     .hero-contact_content > * { margin: 0 !important; }
     .hero-contact_meta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
-    .hero-contact_content .heading { margin-top: 0.5rem !important; margin-bottom: 0.5rem !important; }
+    .hero-contact_content { gap: 0 !important; }
+    .hero-contact_content > * + * { margin-top: 2rem !important; }
+    .hero-contact_content > .eyebrow_wrap + .heading { margin-top: 1.25rem !important; }
+    .hero-contact_content > .heading + * { margin-top: 2rem !important; }
     .hero-contact_list { list-style: none; padding: 0.5rem 0; display: flex; flex-direction: column; gap: 1rem; }
     .hero-contact_link {
       display: inline-flex; align-items: center; gap: 1rem;

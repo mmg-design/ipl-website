@@ -62,7 +62,7 @@ export const team: TeamMember[] = [
     bio: "Pitching mechanics, velocity and arm care.", link: pitching },
   { slug: "jarret-olson", name: "Jarret Olson", role: "High Performance Training", area: "pitching", photo: p("jarret-olson.webp"), position: "20% 50%",
     bio: "Throwing programs and pitching development.", link: pitching },
-  { slug: "aaron-abraham", name: "Aaron Abraham", role: "Director, 2SP", area: "strength",
+  { slug: "aaron-abraham", name: "Aaron Abraham", role: "Director, 2SP", area: "strength", photo: p("aaron-abraham.webp"),
     bio: "Leads strength, speed and conditioning in The Den.", link: den },
   { slug: "jason-novetsky", name: "Dr. Jason Novetsky", role: "Mental Performance Coach", area: "mental", photo: p("cmg-jason.webp"),
     bio: "Confidence and pressure, coached as a skill.", link: mental },
