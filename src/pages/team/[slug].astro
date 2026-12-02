@@ -1,0 +1,69 @@
+---
+import Layout from "@/layouts/BaseLayout.astro";
+import Section from "@/components/wrapper/Section.astro";
+import Scene from "@/components/media/Scene.astro";
+import Button from "@/components/Button.astro";
+import ButtonWrapper from "@/components/wrapper/ButtonWrapper.astro";
+import TeamCard from "@/components/content/TeamCard.astro";
+import CtaMain from "@/components/content/CtaMain.astro";
+import { team, teamAreas, type TeamMember } from "@/data/team";
+
+export function getStaticPaths() {
+  return team.map((member) => ({ params: { slug: member.slug }, props: { member } }));
+}
+const { member } = Astro.props as { member: TeamMember };
+const area = teamAreas.find((a) => a.id === member.area)!;
+const about = member.about ?? [member.bio];
+const others = team.filter((m) => m.area === member.area && m.slug !== member.slug);
+---
+<Layout title={`${member.name}, ${member.role}`} description={`${member.name}, ${member.role} at Inge Performance Lab in Brighton, MI. ${member.bio}`}>
+  <Section aria-label={member.name} theme="light">
+    <div class="team-profile">
+      <a class="team-profile_back" href="/about/#team">← Back to the team</a>
+      <div class="team-profile_grid">
+        <div class="team-profile_photo">
+          {member.photo ? <img src={member.photo} alt={member.name} width="800" height="1000" /> : (
+            <span class="team-card_placeholder" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="9" r="3.5" /><path d="M5 20c1.2-3.6 3.9-5.5 7-5.5s5.8 1.9 7 5.5" /></svg></span>
+          )}
+        </div>
+        <div class="team-profile_content">
+          <p class="team-profile_area">{area.label}</p>
+          <h1 class="team-profile_name">{member.name}</h1>
+          <span class="team-card_role team-profile_role">{member.role}</span>
+          {about.map((para) => <p class="team-profile_text">{para}</p>)}
+          <ButtonWrapper>
+            <Button element="link" href="/contact">Book with {member.name.replace("Dr. ", "").split(" ")[0]}</Button>
+            {member.link && <Button element="link" href={member.link.href} emphasis="secondary">{member.link.label}</Button>}
+          </ButtonWrapper>
+        </div>
+      </div>
+      {others.length > 0 && (
+        <div class="team-profile_more">
+          <h2 class="team-grid_area-title">More from {area.label}</h2>
+          <ul class="team-grid_list" role="list">{others.map((m) => <li><TeamCard member={m} /></li>)}</ul>
+        </div>
+      )}
+    </div>
+  </Section>
+  <Section id="contact" paddingTop="none" paddingBottom="none" aria-label="Contact Inge Performance Lab">
+    <Scene slot="background" variant="cta" />
+    <CtaMain />
+  </Section>
+</Layout>
+<style is:global>
+  @layer components {
+    .team-profile { display: flex; flex-direction: column; gap: 2.5rem; width: 100%; }
+    .team-profile_back { align-self: flex-start; font-weight: var(--primary-bold); color: inherit; text-decoration: none; opacity: 0.75; }
+    .team-profile_back:hover { opacity: 1; }
+    .team-profile_grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; align-items: start; }
+    .team-profile_photo { aspect-ratio: 4 / 5; border-radius: 1rem; overflow: hidden; background: #d9d9d9; }
+    .team-profile_photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .team-profile_content { display: flex; flex-direction: column; gap: 1.5rem; }
+    .team-profile_area { margin: 0; font-size: 0.875rem; font-weight: var(--primary-bold); text-transform: uppercase; letter-spacing: 0.08em; color: #c8321a; }
+    .team-profile_name { margin: 0; font-size: clamp(2.25rem, 4.5vw, 3.5rem); line-height: 1.05; }
+    .team-profile_role { position: static; align-self: flex-start; font-size: 0.9375rem; }
+    .team-profile_text { margin: 0; font-size: 1.125rem; line-height: 1.8; max-width: 38rem; }
+    .team-profile_more { display: flex; flex-direction: column; gap: 2rem; padding-top: 2rem; }
+    @media (width < 48rem) { .team-profile_grid { grid-template-columns: 1fr; gap: 2rem; } }
+  }
+</style>

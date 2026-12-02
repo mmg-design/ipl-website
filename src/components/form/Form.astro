@@ -1,7 +1,7 @@
 ---
 import type { HTMLAttributes } from "astro/types";
 import { slotContent } from "@/utils/slots.ts";
-import { web3formsKey, formEndpoint } from "@/data/forms";
+import { web3formsKey, web3formsDonationKey, formEndpoint } from "@/data/forms";
 
 interface Props extends HTMLAttributes<"form"> {
   /** Set to `false` to omit the component. */
@@ -30,7 +30,8 @@ const {
 const content = await slotContent(Astro.slots);
 // Every form posts to Web3Forms once the key is set, unless a page passes its own endpoint.
 const action = actionProp ?? (web3formsKey ? formEndpoint : undefined);
-const useWeb3 = action === formEndpoint && web3formsKey;
+const accessKey = name === "donation-request" ? web3formsDonationKey : web3formsKey;
+const useWeb3 = action === formEndpoint && accessKey;
 ---
 
 {
@@ -49,7 +50,7 @@ const useWeb3 = action === formEndpoint && web3formsKey;
       >
         {useWeb3 && (
           <>
-            <input type="hidden" name="access_key" value={web3formsKey} />
+            <input type="hidden" name="access_key" value={accessKey} />
             <input type="hidden" name="subject" value={`IPL website: ${name} form`} />
             <input type="hidden" name="from_name" value="Inge Performance Lab website" />
             <input type="checkbox" name="botcheck" class="form_botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" />

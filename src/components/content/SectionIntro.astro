@@ -25,11 +25,13 @@ const { eyebrow, heading, text, id, align = "center", variant = "h2" } = Astro.p
   @layer components {
     .section-intro {
       display: flex; flex-direction: column; align-items: center; text-align: center;
-      gap: 1.5rem; max-width: 48rem; margin-inline: auto; width: 100%;
+      gap: 0; max-width: 48rem; margin-inline: auto; width: 100%;
     }
     .section-intro.is-start { align-items: flex-start; text-align: left; margin-inline: 0; }
     .section-intro > * { margin: 0 !important; }
-    .section-intro .heading + .text { margin-top: 0.5rem !important; }
-    .section-intro .eyebrow_wrap + .heading { margin-top: 0.125rem !important; }
+    .section-intro > * + * { margin-top: 2rem !important; }
+    .section-intro .heading + .text { margin-top: 1.5rem !important; }
+    .section-intro .text + .text { margin-top: 1rem !important; }
+    .section-intro .eyebrow_wrap + .heading { margin-top: 1.25rem !important; }
   }
 </style>

@@ -5,3 +5,19 @@
 @import "./base.css" layer(base);
 @import "./patterns.css" layer(patterns);
 @import "./utilities.css" layer(utilities);
+/*
+ * Site-wide type rhythm. Unlayered on purpose so it wins over per-component
+ * spacing. Any stack that starts with an eyebrow spaces the same way:
+ *   eyebrow -> headline 1.25rem, headline -> copy 1.5rem,
+ *   copy -> copy 1rem, copy -> buttons/other 2rem.
+ * Small card stacks (card details, included grid) keep their own tighter spacing.
+ */
+:has(> .eyebrow_wrap + :is(h1, h2, h3, h4, .heading)):not(.card_details, .included-grid_body) {
+  row-gap: 0;
+  & > * { margin-block: 0; }
+  & > * + * { margin-top: 2rem; }
+  & > .eyebrow_wrap + * { margin-top: 1.25rem; }
+  & > :is(h1, h2, h3, h4, .heading) + :is(p, .text) { margin-top: 1.5rem; }
+  & > h1 + :is(p, .text), & > .heading.text-style-h1 + :is(p, .text) { margin-top: 1.75rem; }
+  & > :is(p, .text) + :is(p, .text) { margin-top: 1rem; }
+}

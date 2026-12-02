@@ -12,8 +12,7 @@ import StoryVideo from "@/components/content/StoryVideo.astro";
 import CoreValues from "@/components/content/CoreValues.astro";
 import BuildingStats from "@/components/content/BuildingStats.astro";
 import CtaMain from "@/components/content/CtaMain.astro";
-import CoachGrid from "@/components/content/CoachGrid.astro";
-import { team } from "@/data/team";
+import TeamGrid from "@/components/content/TeamGrid.astro";
 ---
 
 <Layout theme="dark" overlap title="About Inge Performance Lab">
@@ -53,7 +52,7 @@ import { team } from "@/data/team";
   </Section>
   <!-- Team -->
   <Section id="team" theme="light" aria-label="Our team">
-    <CoachGrid coaches={team} heading="Meet the team" text="The coaches and staff behind every session at IPL." />
+    <TeamGrid />
   </Section>
   <!-- Contact -->
   <Section
