@@ -4,7 +4,6 @@ import Section from "@/components/wrapper/Section.astro";
 import Scene from "@/components/media/Scene.astro";
 import PostHeader from "@/components/blog/PostHeader.astro";
 import PostBody from "@/components/blog/PostBody.astro";
-import NewsletterCard from "@/components/blog/NewsletterCard.astro";
 import BlogTeaser from "@/components/content/BlogTeaser.astro";
 import CtaMain from "@/components/content/CtaMain.astro";
 import { getAllPosts, getPost } from "@/data/posts";
@@ -41,7 +40,7 @@ const schema = {
 
   <Section theme="dark" paddingTop="medium" class="feature_section post_section" aria-label="Article">
     <PostBody body={post.body}>
-      <NewsletterCard slot="aside" />
+      {/* Newsletter signup removed until IPL picks an email tool. */}
     </PostBody>
   </Section>
 
