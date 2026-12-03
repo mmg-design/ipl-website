@@ -1,5 +1,5 @@
 /**
- * About page team, grouped by area. Each person gets a profile page at /team/<slug>.
+ * About page team, grouped by area.
  * Empty `photo` shows the placeholder until a headshot is added.
  */
 const p = (f: string) => `/images/coaches/${f}`;
@@ -38,7 +38,7 @@ const den = { label: "The Den", href: "/the-den" };
 const mental = { label: "Mental performance", href: "/training/mental-performance" };
 
 export const team: TeamMember[] = [
-  { slug: "brandon-inge", name: "Brandon Inge", role: "Founder", area: "leadership", photo: p("brandon-inge.webp"),
+  { slug: "brandon-inge", name: "Brandon Inge", role: "Founder", area: "leadership", photo: p("brandon-inge-headshot.webp"),
     bio: "13 MLB seasons, Detroit Tigers third baseman.",
     about: ["Brandon Inge spent 13 seasons in the major leagues, 12 of them with the Detroit Tigers, and was a 2009 All-Star. He built Inge Performance Lab to give athletes the training environment and coaching he had at the highest level.", "Brandon coaches hitting and fielding at IPL and runs Pro Practice sessions for teams."], link: baseball },
   { slug: "shani-inge", name: "Shani Inge", role: "Co-Founder, Operations", area: "leadership",

@@ -3,7 +3,7 @@ import type { TeamMember } from "@/data/team";
 interface Props { member: TeamMember }
 const { member: m } = Astro.props;
 ---
-<a class="team-card" href={`/team/${m.slug}/`}>
+<div class="team-card">
   <div class="team-card_photo">
     {m.photo ? (
       <img src={m.photo} alt={m.name} loading="lazy" width="800" height="800" style={m.position ? `object-position: ${m.position}` : undefined} />
@@ -17,16 +17,14 @@ const { member: m } = Astro.props;
   <div class="team-card_body">
     <h4 class="team-card_name">{m.name}</h4>
     <p class="team-card_bio">{m.bio}</p>
-    <span class="button_wrap link team-card_more" aria-hidden="true"><span class="button_text text-style-trim">View profile</span></span>
   </div>
-</a>
+</div>
 <style is:global>
   @layer components {
     .team-card { display: flex; flex-direction: column; gap: 1.5rem; color: inherit; text-decoration: none; height: 100%;
       & * { text-decoration: none; } }
     .team-card_photo { position: relative; aspect-ratio: 4 / 5; overflow: hidden; border-radius: 0.75rem; background: #d9d9d9; }
     .team-card_photo img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
-    .team-card:hover .team-card_photo img { transform: scale(1.04); }
     .team-card_placeholder { display: grid; place-items: center; width: 100%; height: 100%; color: #ababab; }
     .team-card_placeholder svg { width: 34%; }
     /* Red role bubble, bottom left of the photo. White on #C8321A clears 4.5:1. */
@@ -39,7 +37,5 @@ const { member: m } = Astro.props;
     .team-card_body { display: flex; flex-direction: column; align-items: flex-start; gap: 0.875rem; }
     .team-card_name { margin: 0; font-size: 1.375rem; line-height: 1.3; font-weight: var(--primary-bold); }
     .team-card_bio { margin: 0; font-size: 1rem; line-height: 1.7; opacity: 0.8; margin-top: 0 !important; }
-    .team-card_more { margin-top: 0.5rem; }
-    .team-card:focus-visible { outline: 2px solid #c8321a; outline-offset: 4px; border-radius: 0.75rem; }
   }
 </style>
